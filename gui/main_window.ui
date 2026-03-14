@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>794</width>
+    <height>542</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="render_container"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>794</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>File</string>
+    </property>
+    <addaction name="actionImport_file"/>
+    <addaction name="actionQuit"/>
+   </widget>
+   <widget class="QMenu" name="menuView">
+    <property name="title">
+     <string>View</string>
+    </property>
+    <widget class="QMenu" name="menuChange_viewing_mode">
+     <property name="title">
+      <string>Change viewing mode</string>
+     </property>
+     <addaction name="actionBackbone"/>
+     <addaction name="actionBall_and_stick"/>
+     <addaction name="actionLine"/>
+     <addaction name="actionRibbon"/>
+     <addaction name="actionSpacefill"/>
+    </widget>
+    <addaction name="menuChange_viewing_mode"/>
+   </widget>
+   <widget class="QMenu" name="menuHelp">
+    <property name="title">
+     <string>Help</string>
+    </property>
+    <addaction name="actionAbout"/>
+    <addaction name="actionHow_to_use"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuView"/>
+   <addaction name="menuHelp"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionImport_file">
+   <property name="text">
+    <string>Import structure file</string>
+   </property>
+   <property name="toolTip">
+    <string>Load a protein by importing its PDB file.</string>
+   </property>
+  </action>
+  <action name="actionAbout">
+   <property name="text">
+    <string>About</string>
+   </property>
+   <property name="toolTip">
+    <string>Information about the program.</string>
+   </property>
+  </action>
+  <action name="actionQuit">
+   <property name="text">
+    <string>Quit</string>
+   </property>
+   <property name="toolTip">
+    <string>Exit the program.</string>
+   </property>
+  </action>
+  <action name="actionBackbone">
+   <property name="text">
+    <string>Backbone</string>
+   </property>
+   <property name="toolTip">
+    <string>Display backbone representation.</string>
+   </property>
+  </action>
+  <action name="actionBall_and_stick">
+   <property name="text">
+    <string>Ball-and-stick</string>
+   </property>
+   <property name="toolTip">
+    <string>Display ball-and-stick representation.</string>
+   </property>
+  </action>
+  <action name="actionLine">
+   <property name="text">
+    <string>Line</string>
+   </property>
+   <property name="toolTip">
+    <string>Display line representation.</string>
+   </property>
+  </action>
+  <action name="actionRibbon">
+   <property name="text">
+    <string>Ribbon</string>
+   </property>
+   <property name="toolTip">
+    <string>Display ribbon representation.</string>
+   </property>
+  </action>
+  <action name="actionSpacefill">
+   <property name="text">
+    <string>Spacefill</string>
+   </property>
+   <property name="toolTip">
+    <string>Display spacefill representation.</string>
+   </property>
+  </action>
+  <action name="actionHow_to_use">
+   <property name="text">
+    <string>How to use</string>
+   </property>
+   <property name="toolTip">
+    <string>Usage guide for the program.</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
